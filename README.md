@@ -1,6 +1,6 @@
 # k-visual-heat
 
-K1366 · 热力图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1366 · 热力图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 热力图单元格分桶色阶映射器，将数值归一化至色板索引 `[0, bins-1]`，常数域落入中位色阶并拒绝缺失值标记。
 
@@ -11,7 +11,7 @@ K1366 · 热力图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import visual_heat;`：
 
 ```sh
-k add kense-labs/k-visual-heat --version "^0.1.0"
+k add kense-labs/k-visual-heat --version "^0.1.1"
 k lock
 k audit
 ```
