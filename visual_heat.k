@@ -1,7 +1,7 @@
 namespace visual_heat;
 
 import std;
-import .internal.core;
+import .internal.visual_heat_core;
 
 struct HeatCell {
     ok:         bool = false,
@@ -26,7 +26,7 @@ fn color_cell(val: i64, missing: bool, min_v: i64, max_v: i64, bins: i64) -> Hea
     if min_v == max_v {
         return HeatCell { ok: true, rc: 0, bin: bins / 2, is_missing: false };
     }
-    let c = core::clamp_i64(val, min_v, max_v);
+    let c = visual_heat_core::clamp_i64(val, min_v, max_v);
     let raw = ((c - min_v) * (bins - 1)) / (max_v - min_v);
     return HeatCell { ok: true, rc: 0, bin: raw, is_missing: false };
 }
