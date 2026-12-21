@@ -10,13 +10,13 @@ struct HeatCell {
     is_missing: bool = false,
 }
 
-fn heat_diagnostic(rc: i64) -> const u8[:] {
+inline fn heat_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_heatmap_scale"; }
     return "unknown_error";
 }
 
-fn color_cell(val: i64, missing: bool, min_v: i64, max_v: i64, bins: i64) -> HeatCell {
+inline fn color_cell(val: i64, missing: bool, min_v: i64, max_v: i64, bins: i64) -> HeatCell {
     if bins <= 0 || max_v < min_v {
         return HeatCell { ok: false, rc: 1, .. };
     }
